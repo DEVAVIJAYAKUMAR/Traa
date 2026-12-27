@@ -14,7 +14,7 @@ jobs:
           java-version: 21
       - run: |
           mkdir www
-          cp index.html www/
+          cp *.html www/index.html
           npm init -y
           npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
           npx cap init "Nivesh Practice" com.deva.nivesh --web-dir www
